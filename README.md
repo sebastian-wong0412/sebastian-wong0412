@@ -1,21 +1,20 @@
-# Sebastian Wong 
+# Sebastian Wong
 
-[![Sebastian Wong's GitHub stats](https://github-readme-stats.vercel.app/api?username=sebastian-wong0412)](https://github.com/anuraghazra/github-readme-stats)
+🤖 **Algorithm Engineer at ByteDance** · 💬 **he/him**
 
-- 🦄 Bachelor of Science & Engineering at THU
-- 🤖 Working on Machine Learning
-- 😄 Pronouns: He/Him
-<!--
-**sebastian-wong0412/sebastian-wong0412** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🎓 Education
 
-Here are some ideas to get you started:
+- **THU** — Bachelor of Science and Bachelor of Engineering
+- **NUS** — Master of Science in Data Science and Machine Learning
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧩 What I enjoy
+
+- 🧠 **Algorithms** — figuring out why a solution works and where it breaks
+- 🛠️ **Software development** — turning an idea into a tool people can use
+- 📝 **Teaching through code** — finding the small example that makes a tricky concept click
+
+## 🎯 What I’m here to do
+
+I build and share learning resources so more people can learn algorithms and software development while spending less time searching and less money on courses. 📚
+
+[![Sebastian’s GitHub stats](https://github-readme-stats.vercel.app/api?username=sebastian-wong0412&show_icons=true&hide_border=true&theme=transparent)](https://github.com/sebastian-wong0412)
